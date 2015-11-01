@@ -1,5 +1,5 @@
-## Simulations
-- in default.in set simulation to true.
+Globalcurve can be used in simulation mode as well as curve fitting mode.
+- in default.in set simulation to t (true).
 - run globalcurve as usual
 - enter the .ans file name that contains the model you wish to simulate
 - give the tcal, lims1, lims2, lims3, which appear in the header of .glo files
