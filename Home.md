@@ -71,7 +71,7 @@ In windows, use PowerShell. To access documents, which are shared using VMWARE, 
 - enter the .ans file name that contains the model you wish to simulate
 - give the tcal, lims1, lims2, lims3, which appear in the header of .glo files
 - enter the full width half maximum of the impulse response function (IRF), also called the lamp function (in time scale used for tcal, nanoseconds). The IRF is modeled as a Gaussian.
-- Add Poissonian noise?
+- Add Poisson noise?
 ```
 Enter answer filename: exp1.ans
  Enter simulation pearameters for expt #       1
@@ -83,4 +83,3 @@ Enter answer filename: exp1.ans
 Add noise (t,f)? t
 ```
 ![Figure 1. Plot of a simulated 1 exponential decay](https://github.com/RobinsonLab/GlobalCurve/blob/master/docs/images/Simulated_1_exp_decay.png?raw=true)
-[Figure 1. Plot of a simulated 1 exponential decay](https://github.com/RobinsonLab/GlobalCurve/blob/master/docs/images/Simulated_1_exp_decay.png)
