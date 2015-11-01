@@ -70,6 +70,8 @@ In windows, use PowerShell. To access documents, which are shared using VMWARE, 
 - run globalcurve as usual
 - enter the .ans file name that contains the model you wish to simulate
 - give the tcal, lims1, lims2, lims3, which appear in the header of .glo files
+- enter the full width half maximum of the impulse response function (IRF), also called the lamp function (in time scale used for tcal, nanoseconds). The IRF is modeled as a Gaussian.
+- Add Poissonian noise?
 ```
 Enter answer filename: exp1.ans
  Enter simulation pearameters for expt #       1
@@ -80,3 +82,4 @@ Enter answer filename: exp1.ans
  Simulation mode:
 Add noise (t,f)? t
 ```
+![](file:///Users/jmrobinson/Desktop/Screen%20Shot%202015-10-31%20at%2010.11.54%20PM.png)
