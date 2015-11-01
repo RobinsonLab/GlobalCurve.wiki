@@ -1,3 +1,3 @@
 Home
-  Analysis
-  Simulations
+- Analysis
+- Simulations
