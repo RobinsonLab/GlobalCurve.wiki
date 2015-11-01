@@ -21,5 +21,6 @@ Add noise (t,f)? t
 - change values in .ans file to give a different set of starting parametrs
 - you may need to change q-shift in the .glo file.
 - run globalcurve
+- recovered parameters are spot on
 - chi^2 should be 1. Autocorrelation should be flat with y scale +/- 0.1
 ![Figure 2. Fit to simulated 1 exponential decay.](https://github.com/RobinsonLab/GlobalCurve/blob/master/docs/images/Fit_to_simulated_1_exp.png?raw=true)
