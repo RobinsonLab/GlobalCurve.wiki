@@ -71,14 +71,12 @@ In windows, use PowerShell. To access documents, which are shared using VMWARE, 
 - enter the .ans file name that contains the model you wish to simulate
 - give the tcal, lims1, lims2, lims3, which appear in the header of .glo files
 ```
-0.016,55,350,103
+Enter answer filename: exp1.ans
+ Enter simulation pearameters for expt #       1
+ Enter tcal, lims1, lims2, lims3:
+0.016,55,350,70
+ Enter fwhm of the lamp function (in units of tcal):
+0.1
+ Simulation mode:
+Add noise (t,f)? t
 ```
-- enter the fwhm of the impulse resonse curve. Here it is modeled as a gaussian. 
-```
-0.05
-```
-- add nose?
-```
-y
-```
-
