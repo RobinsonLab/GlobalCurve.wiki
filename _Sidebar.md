@@ -1,4 +1,3 @@
-Home
-- [Fitting examples](https://github.com/RobinsonLab/GlobalCurve/wiki/Fitting-examples)
+[Home](https://github.com/RobinsonLab/GlobalCurve/wiki)
 - [Fitting examples](Fitting-examples)
-- Simulations
+- [Simulations](Simulations)
