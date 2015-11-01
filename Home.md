@@ -82,4 +82,4 @@ Enter answer filename: exp1.ans
  Simulation mode:
 Add noise (t,f)? t
 ```
-![](file:///Users/jmrobinson/Desktop/Screen%20Shot%202015-10-31%20at%2010.11.54%20PM.png)
+[Figure 1. Plot of a simulated 1 exponential decay](https://github.com/RobinsonLab/GlobalCurve/blob/master/docs/images/Simulated_1_exp_decay.png)
