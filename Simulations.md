@@ -16,3 +16,8 @@ Enter answer filename: exp1.ans
 Add noise (t,f)? t
 ```
 ![Figure 1. Plot of a simulated 1 exponential decay](https://github.com/RobinsonLab/GlobalCurve/blob/master/docs/images/Simulated_1_exp_decay.png?raw=true)
+### Validate the simulation
+- change in default.in, change simulation to false.
+- change values in .ans file to give a different set of starting parametrs
+- run globalcurve
+- chi^2 should be 1. Autocorrelation should be flat with y scale +/- 0.1
