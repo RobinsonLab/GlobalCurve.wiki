@@ -24,3 +24,6 @@ Add noise (t,f)? t
 - recovered parameters are spot on
 - chi^2 should be 1. Autocorrelation should be flat with y scale +/- 0.1
 ![Figure 2. Fit to simulated 1 exponential decay.](https://github.com/RobinsonLab/GlobalCurve/blob/master/docs/images/Fit_to_simulated_1_exp.png?raw=true)
+If you want to plot on a log scale, in in default.in set "plot out fluorescence on a log-linear plot
+" to f.
+
